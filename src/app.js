@@ -16,3 +16,4 @@ function agregarItem(texto) {
 document.getElementById("btnAgregar").addEventListener("click", () => {
   agregarItem("Nuevo ítem");
 });
+
